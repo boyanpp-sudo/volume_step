@@ -2,6 +2,10 @@
 
 Minimal Windows volume-control app built in Rust with configurable volume-key step sizes (`1..=10`).
 
+## Security & Scan
+
+![VirusTotal scan for volume_step-v0.1.0-x64.exe](assets/virustotal.png)
+
 ## Download
 Grab `volume_step-v0.1.0-x64.exe` from the [Releases](https://github.com/boyanpp-sudo/volume_step/releases) page and run it directly—no installer required.
 
