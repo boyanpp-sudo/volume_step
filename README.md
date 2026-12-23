@@ -1,3 +1,4 @@
+[![Listed on Rustyard](https://rustyard.store/badge.svg)](https://rustyard.store/apps/volume-step/)
 # Volume Step
 
 Minimal Windows volume-control app built in Rust with configurable volume-key step sizes (`1..=10`).
