@@ -22,3 +22,5 @@ cargo build --release
 ```
 
 The compiled binary will be at `target\release\volume_step.exe`.
+
+*Licensed under MIT.*
